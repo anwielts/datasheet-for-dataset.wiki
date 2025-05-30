@@ -8,7 +8,7 @@ One stop shop for creating consistent and structured documentation about your da
 - Support of image and video data
 - Support of sound data
 
-Average vs single data point?
+Average of data points vs single data point?
 
 ### Domain specific datasheet
 If your data does not contain any personal information than your datasheet should structurally look different than one where data on humans is involved.
