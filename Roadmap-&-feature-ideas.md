@@ -6,7 +6,7 @@ One stop shop for creating consistent and structured documentation about your da
 ### Data sources
 - Support of time series/tabular data from pandas AND polars
 - Support of image and video data
-- Support of voice data
+- Support of sound data
 
 ### Domain specific datasheet
 If your data does not contain any personal information than your datasheet should structurally look different than one where data on humans is involved.
